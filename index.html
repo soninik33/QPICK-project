@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QPICK Shop</title>
+<link rel="stylesheet" href="./main.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  QPICK
+  <div class="icons">
+    <i class="fa-solid fa-heart" onclick="openFavs()"></i>
+    <i class="fa-solid fa-cart-shopping" onclick="openCart()"></i>
+  </div>
+</header>
+
+<div class="controls">
+  <select id="filter">
+    <option value="all">Barchasi</option>
+    <option value="phones">Telefonlar</option>
+    <option value="headphones">Naushniklar</option>
+  </select>
+</div>
+
+<div class="products" id="products"></div>
+
+<div class="page" id="favoritesPage">
+  <h2>❤️ Favorites</h2>
+  <div class="products" id="favList"></div>
+  <button onclick="home()">⬅ Ortga</button>
+</div>
+
+<div class="page" id="cartPage">
+  <h2>🛒 Korzina</h2>
+  <div id="cartList"></div>
+  <button onclick="home()">⬅ Ortga</button>
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
